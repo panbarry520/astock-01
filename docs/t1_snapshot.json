@@ -1,151 +1,115 @@
 {
-  "generatedAt": "2026/12/3 14:45:00",
-  "signalTime": "2026-12-03T06:45:00.084Z",
+  "generatedAt": "2026/12/4 14:45:00",
+  "signalTime": "2026-12-04T06:45:00.051Z",
   "sampleTier": "strict",
   "lateSnapshot": false,
   "dataValid": true,
-  "date": "2026-12-03",
-  "marketScore": 54,
-  "marketState": "warn",
-  "marketLabel": "🟡 短线市场温度 54/100",
+  "date": "2026-12-04",
+  "marketScore": 36,
+  "marketState": "no",
+  "marketLabel": "🔴 短线市场温度 36/100",
   "gate": {
-    "tier": "warn",
-    "allow": true,
-    "requireQ": 80,
-    "requireO": 80,
-    "label": "精选交易（温度50-69，Q≥80 且 O≥80）"
+    "tier": "no",
+    "allow": false,
+    "requireQ": null,
+    "requireO": null,
+    "label": "禁止隔夜交易（温度<50）"
   },
-  "weekendHold": false,
+  "weekendHold": true,
   "funnel": {
     "total": 5566,
-    "rejectST": 462,
-    "rejectLimit": 88,
-    "rejectPct": 4289,
-    "rejectVolRatio": 282,
-    "rejectTurnover": 283,
-    "rejectMktcap": 110,
-    "passed": 52
+    "rejectST": 466,
+    "rejectLimit": 42,
+    "rejectPct": 4849,
+    "rejectVolRatio": 32,
+    "rejectTurnover": 126,
+    "rejectMktcap": 32,
+    "passed": 19
   },
   "benchmark": [
     {
-      "code": "688262",
-      "name": "国芯科技",
-      "pct": 8.9,
-      "volRatio": 1.72,
-      "turnover": 5.7,
-      "industry": "半导体"
-    },
-    {
-      "code": "300579",
-      "name": "数字认证",
-      "pct": 8.87,
-      "volRatio": 2.66,
-      "turnover": 9.22,
-      "industry": "软件开发"
-    },
-    {
-      "code": "002827",
-      "name": "高争民爆",
-      "pct": 8.69,
-      "volRatio": 2.34,
-      "turnover": 7.19,
-      "industry": "化学制品"
-    },
-    {
-      "code": "301209",
-      "name": "联合化学",
-      "pct": 8.28,
-      "volRatio": 1.64,
-      "turnover": 11.03,
-      "industry": "化学制品"
-    },
-    {
-      "code": "688696",
-      "name": "极米科技",
-      "pct": 7.94,
-      "volRatio": 2.17,
-      "turnover": 6.08,
-      "industry": "黑色家电"
-    },
-    {
-      "code": "688106",
-      "name": "金宏气体",
-      "pct": 7.86,
-      "volRatio": 3.28,
-      "turnover": 6.1,
+      "code": "688371",
+      "name": "菲沃泰",
+      "pct": 5.95,
+      "volRatio": 1.63,
+      "turnover": 6.82,
       "industry": "电子化学品Ⅱ"
     },
     {
-      "code": "600480",
-      "name": "凌云股份",
-      "pct": 7.56,
-      "volRatio": 3.42,
-      "turnover": 4.37,
-      "industry": "汽车零部件"
+      "code": "300641",
+      "name": "正丹股份",
+      "pct": 5.74,
+      "volRatio": 6.6,
+      "turnover": 8.41,
+      "industry": "化学制品"
     },
     {
-      "code": "002497",
-      "name": "雅化集团",
-      "pct": 7.2,
-      "volRatio": 4.41,
-      "turnover": 8.93,
-      "industry": "化学制品"
+      "code": "300293",
+      "name": "蓝英装备",
+      "pct": 5.72,
+      "volRatio": 2.23,
+      "turnover": 10.28,
+      "industry": "专用设备"
+    },
+    {
+      "code": "002987",
+      "name": "京北方",
+      "pct": 4.72,
+      "volRatio": 3.44,
+      "turnover": 5.75,
+      "industry": "软件开发"
+    },
+    {
+      "code": "300130",
+      "name": "新国都",
+      "pct": 3.82,
+      "volRatio": 3.43,
+      "turnover": 10.05,
+      "industry": "计算机设备"
+    },
+    {
+      "code": "605318",
+      "name": "法狮龙",
+      "pct": 3.8,
+      "volRatio": 1.47,
+      "turnover": 3.58,
+      "industry": "装修建材"
     },
     {
       "code": "688545",
       "name": "兴福电子",
-      "pct": 7.17,
-      "volRatio": 2.04,
-      "turnover": 7.13,
+      "pct": 3.59,
+      "volRatio": 1.51,
+      "turnover": 7.74,
       "industry": "电子化学品Ⅱ"
     },
     {
-      "code": "300768",
-      "name": "迪普科技",
-      "pct": 7.01,
-      "volRatio": 3.12,
-      "turnover": 4.97,
-      "industry": "软件开发"
+      "code": "600993",
+      "name": "马应龙",
+      "pct": 3.57,
+      "volRatio": 2.29,
+      "turnover": 3,
+      "industry": "中药Ⅱ"
+    },
+    {
+      "code": "002567",
+      "name": "唐人神",
+      "pct": 3.46,
+      "volRatio": 2.68,
+      "turnover": 5.09,
+      "industry": "饲料"
+    },
+    {
+      "code": "300674",
+      "name": "宇信科技",
+      "pct": 3.38,
+      "volRatio": 2.48,
+      "turnover": 8.4,
+      "industry": "IT服务Ⅱ"
     }
   ],
   "formal": [],
-  "candidates": [
-    {
-      "code": "688545",
-      "name": "兴福电子",
-      "price": 64.57,
-      "pct": 7.17,
-      "industry": "电子化学品Ⅱ",
-      "volMulti": 163.44,
-      "turnover": 7.13,
-      "delta": null,
-      "dayHighTime": "10:57",
-      "tailNewHigh": false,
-      "closePos": 52,
-      "crowding": "中拥挤",
-      "fundTypes": [
-        "中性"
-      ],
-      "qualityScore": 69,
-      "overnightScore": 25,
-      "marketScore": 54,
-      "dataStatus": "invalid",
-      "passed": false,
-      "recommendation": "观望",
-      "shadow": false
-    }
-  ],
+  "candidates": [],
   "shadow": [],
-  "all": [
-    {
-      "code": "688545",
-      "name": "兴福电子",
-      "industry": "电子化学品Ⅱ",
-      "quality": 69,
-      "overnight": 25,
-      "passed": false,
-      "shadow": false,
-      "dataStatus": "invalid"
-    }
-  ]
+  "all": []
 }
