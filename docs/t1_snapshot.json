@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026/12/4 14:45:00",
-  "signalTime": "2026-12-04T06:45:00.051Z",
-  "sampleTier": "strict",
-  "lateSnapshot": false,
-  "dataValid": true,
-  "date": "2026-12-04",
-  "marketScore": 36,
+  "generatedAt": "2026/12/8 01:46:53",
+  "signalTime": "2026-12-07T17:46:53.215Z",
+  "sampleTier": "late",
+  "lateSnapshot": true,
+  "dataValid": false,
+  "date": "2026-12-07",
+  "marketScore": 12,
   "marketState": "no",
-  "marketLabel": "🔴 短线市场温度 36/100",
+  "marketLabel": "🔴 短线市场温度 12/100",
   "gate": {
     "tier": "no",
     "allow": false,
@@ -15,99 +15,18 @@
     "requireO": null,
     "label": "禁止隔夜交易（温度<50）"
   },
-  "weekendHold": true,
+  "weekendHold": false,
   "funnel": {
-    "total": 5566,
-    "rejectST": 466,
-    "rejectLimit": 42,
-    "rejectPct": 4849,
-    "rejectVolRatio": 32,
-    "rejectTurnover": 126,
-    "rejectMktcap": 32,
-    "passed": 19
+    "total": 0,
+    "rejectST": 0,
+    "rejectLimit": 0,
+    "rejectPct": 0,
+    "rejectVolRatio": 0,
+    "rejectTurnover": 0,
+    "rejectMktcap": 0,
+    "passed": 0
   },
-  "benchmark": [
-    {
-      "code": "688371",
-      "name": "菲沃泰",
-      "pct": 5.95,
-      "volRatio": 1.63,
-      "turnover": 6.82,
-      "industry": "电子化学品Ⅱ"
-    },
-    {
-      "code": "300641",
-      "name": "正丹股份",
-      "pct": 5.74,
-      "volRatio": 6.6,
-      "turnover": 8.41,
-      "industry": "化学制品"
-    },
-    {
-      "code": "300293",
-      "name": "蓝英装备",
-      "pct": 5.72,
-      "volRatio": 2.23,
-      "turnover": 10.28,
-      "industry": "专用设备"
-    },
-    {
-      "code": "002987",
-      "name": "京北方",
-      "pct": 4.72,
-      "volRatio": 3.44,
-      "turnover": 5.75,
-      "industry": "软件开发"
-    },
-    {
-      "code": "300130",
-      "name": "新国都",
-      "pct": 3.82,
-      "volRatio": 3.43,
-      "turnover": 10.05,
-      "industry": "计算机设备"
-    },
-    {
-      "code": "605318",
-      "name": "法狮龙",
-      "pct": 3.8,
-      "volRatio": 1.47,
-      "turnover": 3.58,
-      "industry": "装修建材"
-    },
-    {
-      "code": "688545",
-      "name": "兴福电子",
-      "pct": 3.59,
-      "volRatio": 1.51,
-      "turnover": 7.74,
-      "industry": "电子化学品Ⅱ"
-    },
-    {
-      "code": "600993",
-      "name": "马应龙",
-      "pct": 3.57,
-      "volRatio": 2.29,
-      "turnover": 3,
-      "industry": "中药Ⅱ"
-    },
-    {
-      "code": "002567",
-      "name": "唐人神",
-      "pct": 3.46,
-      "volRatio": 2.68,
-      "turnover": 5.09,
-      "industry": "饲料"
-    },
-    {
-      "code": "300674",
-      "name": "宇信科技",
-      "pct": 3.38,
-      "volRatio": 2.48,
-      "turnover": 8.4,
-      "industry": "IT服务Ⅱ"
-    }
-  ],
+  "benchmark": [],
   "formal": [],
   "candidates": [],
   "shadow": [],
