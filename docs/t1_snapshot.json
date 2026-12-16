@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026/12/16 14:45:00",
-  "signalTime": "2026-12-16T06:45:00.101Z",
-  "sampleTier": "strict",
-  "lateSnapshot": false,
-  "dataValid": true,
+  "generatedAt": "2026/12/17 00:27:24",
+  "signalTime": "2026-12-16T16:27:24.113Z",
+  "sampleTier": "late",
+  "lateSnapshot": true,
+  "dataValid": false,
   "date": "2026-12-16",
-  "marketScore": 37,
+  "marketScore": 40,
   "marketState": "no",
-  "marketLabel": "🔴 短线市场温度 37/100",
+  "marketLabel": "🔴 短线市场温度 40/100",
   "gate": {
     "tier": "no",
     "allow": false,
@@ -17,99 +17,305 @@
   },
   "weekendHold": false,
   "funnel": {
-    "total": 5168,
-    "rejectST": 444,
-    "rejectLimit": 20,
-    "rejectPct": 4458,
-    "rejectVolRatio": 0,
-    "rejectTurnover": 205,
-    "rejectMktcap": 22,
-    "passed": 19
+    "total": 5368,
+    "rejectST": 462,
+    "rejectLimit": 41,
+    "rejectPct": 4463,
+    "rejectVolRatio": 98,
+    "rejectTurnover": 150,
+    "rejectMktcap": 83,
+    "passed": 71
   },
   "benchmark": [
     {
-      "code": "300278",
-      "name": "华昌达",
-      "pct": 7.51,
-      "volRatio": 42.14,
-      "turnover": 6.31,
+      "code": "688160",
+      "name": "步科股份",
+      "pct": 9.31,
+      "volRatio": 1.88,
+      "turnover": 5.22,
       "industry": "自动化设备"
     },
     {
-      "code": "600903",
-      "name": "贵州燃气",
-      "pct": 7.32,
-      "volRatio": 52.12,
-      "turnover": 5.25,
-      "industry": "燃气Ⅱ"
+      "code": "600375",
+      "name": "汉马科技",
+      "pct": 8.54,
+      "volRatio": 7.02,
+      "turnover": 10.11,
+      "industry": "商用车"
     },
     {
-      "code": "000026",
-      "name": "飞亚达",
-      "pct": 7.03,
-      "volRatio": 9.98,
-      "turnover": 3.33,
-      "industry": "饰品"
-    },
-    {
-      "code": "002031",
-      "name": "巨轮智能",
-      "pct": 6.86,
-      "volRatio": 46.87,
-      "turnover": 8.71,
-      "industry": "专用设备"
-    },
-    {
-      "code": "002456",
-      "name": "欧菲光",
-      "pct": 5.61,
-      "volRatio": 5.73,
-      "turnover": 3.18,
-      "industry": "光学光电子"
-    },
-    {
-      "code": "688797",
-      "name": "臻宝科技",
-      "pct": 4.79,
-      "volRatio": 7.66,
-      "turnover": 6.85,
-      "industry": "半导体"
-    },
-    {
-      "code": "002931",
-      "name": "锋龙股份",
-      "pct": 3.83,
-      "volRatio": 9.47,
-      "turnover": 4.28,
-      "industry": "通用设备"
-    },
-    {
-      "code": "300300",
-      "name": "海峡创新",
-      "pct": 3.51,
-      "volRatio": 5.88,
-      "turnover": 4.95,
-      "industry": "IT服务Ⅱ"
-    },
-    {
-      "code": "603666",
-      "name": "亿嘉和",
-      "pct": 3.27,
-      "volRatio": 11.5,
-      "turnover": 3.3,
+      "code": "688320",
+      "name": "禾川科技",
+      "pct": 7.57,
+      "volRatio": 2.45,
+      "turnover": 10.36,
       "industry": "自动化设备"
     },
     {
-      "code": "600877",
-      "name": "电科芯片",
-      "pct": 3.27,
-      "volRatio": 26.46,
-      "turnover": 3.49,
-      "industry": "半导体"
+      "code": "003013",
+      "name": "地铁设计",
+      "pct": 7.16,
+      "volRatio": 1.4,
+      "turnover": 4.67,
+      "industry": "工程咨询服务Ⅱ"
+    },
+    {
+      "code": "300400",
+      "name": "劲拓股份",
+      "pct": 7.01,
+      "volRatio": 2.49,
+      "turnover": 6.16,
+      "industry": "自动化设备"
+    },
+    {
+      "code": "600821",
+      "name": "金开新能",
+      "pct": 6.73,
+      "volRatio": 2.76,
+      "turnover": 10.94,
+      "industry": "电力"
+    },
+    {
+      "code": "301216",
+      "name": "万凯新材",
+      "pct": 6.62,
+      "volRatio": 2.47,
+      "turnover": 5.12,
+      "industry": "塑料"
+    },
+    {
+      "code": "300684",
+      "name": "中石科技",
+      "pct": 6.52,
+      "volRatio": 1.81,
+      "turnover": 11.34,
+      "industry": "电子化学品Ⅱ"
+    },
+    {
+      "code": "688772",
+      "name": "珠海冠宇",
+      "pct": 6.32,
+      "volRatio": 2.01,
+      "turnover": 4.35,
+      "industry": "电池"
+    },
+    {
+      "code": "001283",
+      "name": "豪鹏科技",
+      "pct": 6.31,
+      "volRatio": 2.22,
+      "turnover": 6.65,
+      "industry": "电池"
     }
   ],
   "formal": [],
-  "candidates": [],
+  "candidates": [
+    {
+      "code": "002611",
+      "name": "东方精工",
+      "price": 14.06,
+      "pct": 5.32,
+      "industry": "专用设备",
+      "volMulti": 189.55,
+      "turnover": 7.4,
+      "delta": -0.3,
+      "dayHighTime": "13:03",
+      "tailNewHigh": false,
+      "closePos": 73,
+      "crowding": "低拥挤",
+      "fundTypes": [
+        "中性"
+      ],
+      "qualityScore": 64,
+      "overnightScore": 50,
+      "marketScore": 40,
+      "dataStatus": "invalid",
+      "passed": false,
+      "recommendation": "禁止",
+      "shadow": false
+    },
+    {
+      "code": "300224",
+      "name": "正海磁材",
+      "price": 13.49,
+      "pct": 4.17,
+      "industry": "金属新材料",
+      "volMulti": 158.27,
+      "turnover": 5.41,
+      "delta": -0.62,
+      "dayHighTime": "14:11",
+      "tailNewHigh": false,
+      "closePos": 81,
+      "crowding": "低拥挤",
+      "fundTypes": [
+        "中性"
+      ],
+      "qualityScore": 63,
+      "overnightScore": 58,
+      "marketScore": 40,
+      "dataStatus": "invalid",
+      "passed": false,
+      "recommendation": "禁止",
+      "shadow": false
+    },
+    {
+      "code": "001298",
+      "name": "好上好",
+      "price": 15.65,
+      "pct": 3.99,
+      "industry": "其他电子Ⅱ",
+      "volMulti": 203.5,
+      "turnover": 6.62,
+      "delta": -0.13,
+      "dayHighTime": "10:29",
+      "tailNewHigh": false,
+      "closePos": 54,
+      "crowding": "低拥挤",
+      "fundTypes": [
+        "中性"
+      ],
+      "qualityScore": 63,
+      "overnightScore": 60,
+      "marketScore": 40,
+      "dataStatus": "invalid",
+      "passed": false,
+      "recommendation": "禁止",
+      "shadow": false
+    },
+    {
+      "code": "300353",
+      "name": "东土科技",
+      "price": 16.31,
+      "pct": 3.95,
+      "industry": "通信设备",
+      "volMulti": 135.59,
+      "turnover": 7.86,
+      "delta": -0.19,
+      "dayHighTime": "13:26",
+      "tailNewHigh": false,
+      "closePos": 81,
+      "crowding": "低拥挤",
+      "fundTypes": [
+        "中性"
+      ],
+      "qualityScore": 61,
+      "overnightScore": 65,
+      "marketScore": 40,
+      "dataStatus": "invalid",
+      "passed": false,
+      "recommendation": "禁止",
+      "shadow": false
+    },
+    {
+      "code": "002896",
+      "name": "中大力德",
+      "price": 58.73,
+      "pct": 3.27,
+      "industry": "通用设备",
+      "volMulti": 202.47,
+      "turnover": 7.04,
+      "delta": -0.37,
+      "dayHighTime": "13:07",
+      "tailNewHigh": false,
+      "closePos": 80,
+      "crowding": "低拥挤",
+      "fundTypes": [
+        "中性"
+      ],
+      "qualityScore": 61,
+      "overnightScore": 65,
+      "marketScore": 40,
+      "dataStatus": "invalid",
+      "passed": false,
+      "recommendation": "禁止",
+      "shadow": false
+    },
+    {
+      "code": "001232",
+      "name": "嘉立创",
+      "price": 193.47,
+      "pct": 5.1,
+      "industry": "元件",
+      "volMulti": 141.88,
+      "turnover": 8.5,
+      "delta": -0.13,
+      "dayHighTime": "13:13",
+      "tailNewHigh": false,
+      "closePos": 76,
+      "crowding": "中拥挤",
+      "fundTypes": [
+        "中性"
+      ],
+      "qualityScore": 60,
+      "overnightScore": 40,
+      "marketScore": 40,
+      "dataStatus": "invalid",
+      "passed": false,
+      "recommendation": "禁止",
+      "shadow": false
+    }
+  ],
   "shadow": [],
-  "all": []
+  "all": [
+    {
+      "code": "002611",
+      "name": "东方精工",
+      "industry": "专用设备",
+      "quality": 64,
+      "overnight": 50,
+      "passed": false,
+      "shadow": false,
+      "dataStatus": "invalid"
+    },
+    {
+      "code": "300224",
+      "name": "正海磁材",
+      "industry": "金属新材料",
+      "quality": 63,
+      "overnight": 58,
+      "passed": false,
+      "shadow": false,
+      "dataStatus": "invalid"
+    },
+    {
+      "code": "001298",
+      "name": "好上好",
+      "industry": "其他电子Ⅱ",
+      "quality": 63,
+      "overnight": 60,
+      "passed": false,
+      "shadow": false,
+      "dataStatus": "invalid"
+    },
+    {
+      "code": "300353",
+      "name": "东土科技",
+      "industry": "通信设备",
+      "quality": 61,
+      "overnight": 65,
+      "passed": false,
+      "shadow": false,
+      "dataStatus": "invalid"
+    },
+    {
+      "code": "002896",
+      "name": "中大力德",
+      "industry": "通用设备",
+      "quality": 61,
+      "overnight": 65,
+      "passed": false,
+      "shadow": false,
+      "dataStatus": "invalid"
+    },
+    {
+      "code": "001232",
+      "name": "嘉立创",
+      "industry": "元件",
+      "quality": 60,
+      "overnight": 40,
+      "passed": false,
+      "shadow": false,
+      "dataStatus": "invalid"
+    }
+  ]
 }
