@@ -1,104 +1,34 @@
 {
-  "generatedAt": "2026/12/22 21:07:01",
-  "signalTime": "2026-12-22T13:07:01.492Z",
+  "generatedAt": "2026/12/23 20:50:54",
+  "signalTime": "2026-12-23T12:50:54.215Z",
   "sampleTier": "late",
   "lateSnapshot": true,
   "dataValid": false,
-  "date": "2026-12-22",
-  "marketScore": 30,
-  "marketState": "no",
-  "marketLabel": "🔴 短线市场温度 30/100",
+  "date": "2026-12-23",
+  "marketScore": 50,
+  "marketState": "warn",
+  "marketLabel": "🟡 短线市场温度 50/100",
   "gate": {
-    "tier": "no",
-    "allow": false,
-    "requireQ": null,
-    "requireO": null,
-    "label": "禁止隔夜交易（温度<50）"
+    "tier": "warn",
+    "allow": true,
+    "requireQ": 80,
+    "requireO": 80,
+    "label": "精选交易（温度50-69，Q≥80 且 O≥80）"
   },
   "weekendHold": false,
   "funnel": {
-    "total": 5300,
-    "rejectST": 458,
-    "rejectLimit": 42,
-    "rejectPct": 4498,
-    "rejectVolRatio": 48,
-    "rejectTurnover": 184,
-    "rejectMktcap": 40,
-    "passed": 30
+    "total": 4500,
+    "rejectST": 423,
+    "rejectLimit": 37,
+    "rejectPct": 3803,
+    "rejectVolRatio": 27,
+    "rejectTurnover": 147,
+    "rejectMktcap": 44,
+    "passed": 19
   },
   "benchmark": [],
   "formal": [],
-  "candidates": [
-    {
-      "code": "300783",
-      "name": "三只松鼠",
-      "price": 18.65,
-      "pct": 3.1,
-      "industry": "休闲食品",
-      "volMulti": 114.11,
-      "turnover": 5.43,
-      "delta": 0.55,
-      "dayHighTime": "14:58",
-      "tailNewHigh": true,
-      "closePos": 100,
-      "crowding": "低拥挤",
-      "fundTypes": [
-        "中性"
-      ],
-      "qualityScore": 75,
-      "overnightScore": 22,
-      "marketScore": 30,
-      "dataStatus": "invalid",
-      "passed": false,
-      "recommendation": "禁止",
-      "shadow": false
-    },
-    {
-      "code": "301216",
-      "name": "万凯新材",
-      "price": 16.09,
-      "pct": 4.55,
-      "industry": "塑料",
-      "volMulti": 210.67,
-      "turnover": 6.26,
-      "delta": 0.45,
-      "dayHighTime": "09:45",
-      "tailNewHigh": false,
-      "closePos": 66,
-      "crowding": "中拥挤",
-      "fundTypes": [
-        "中性"
-      ],
-      "qualityScore": 63,
-      "overnightScore": 50,
-      "marketScore": 30,
-      "dataStatus": "invalid",
-      "passed": false,
-      "recommendation": "禁止",
-      "shadow": false
-    }
-  ],
+  "candidates": [],
   "shadow": [],
-  "all": [
-    {
-      "code": "300783",
-      "name": "三只松鼠",
-      "industry": "休闲食品",
-      "quality": 75,
-      "overnight": 22,
-      "passed": false,
-      "shadow": false,
-      "dataStatus": "invalid"
-    },
-    {
-      "code": "301216",
-      "name": "万凯新材",
-      "industry": "塑料",
-      "quality": 63,
-      "overnight": 50,
-      "passed": false,
-      "shadow": false,
-      "dataStatus": "invalid"
-    }
-  ]
+  "all": []
 }
