@@ -1,34 +1,70 @@
 {
-  "generatedAt": "2026/12/25 20:47:10",
-  "signalTime": "2026-12-25T12:47:10.227Z",
+  "generatedAt": "2026/12/28 23:00:23",
+  "signalTime": "2026-12-28T15:00:23.682Z",
   "sampleTier": "late",
   "lateSnapshot": true,
   "dataValid": false,
-  "date": "2026-12-25",
-  "marketScore": 46,
-  "marketState": "no",
-  "marketLabel": "🔴 短线市场温度 46/100",
+  "date": "2026-12-28",
+  "marketScore": 60,
+  "marketState": "warn",
+  "marketLabel": "🟡 短线市场温度 60/100",
   "gate": {
-    "tier": "no",
-    "allow": false,
-    "requireQ": null,
-    "requireO": null,
-    "label": "禁止隔夜交易（温度<50）"
+    "tier": "warn",
+    "allow": true,
+    "requireQ": 80,
+    "requireO": 80,
+    "label": "精选交易（温度50-69，Q≥80 且 O≥80）"
   },
-  "weekendHold": true,
+  "weekendHold": false,
   "funnel": {
-    "total": 4370,
-    "rejectST": 418,
-    "rejectLimit": 30,
-    "rejectPct": 3686,
-    "rejectVolRatio": 37,
-    "rejectTurnover": 136,
-    "rejectMktcap": 32,
-    "passed": 31
+    "total": 5070,
+    "rejectST": 458,
+    "rejectLimit": 54,
+    "rejectPct": 4101,
+    "rejectVolRatio": 154,
+    "rejectTurnover": 200,
+    "rejectMktcap": 63,
+    "passed": 40
   },
   "benchmark": [],
   "formal": [],
-  "candidates": [],
+  "candidates": [
+    {
+      "code": "002448",
+      "name": "中原内配",
+      "price": 10.56,
+      "pct": 6.24,
+      "industry": "汽车零部件",
+      "volMulti": 378.06,
+      "turnover": 7.19,
+      "delta": 0.6,
+      "dayHighTime": "11:14",
+      "tailNewHigh": false,
+      "closePos": 90,
+      "crowding": "低拥挤",
+      "fundTypes": [
+        "中性"
+      ],
+      "qualityScore": 61,
+      "overnightScore": 65,
+      "marketScore": 60,
+      "dataStatus": "invalid",
+      "passed": false,
+      "recommendation": "观望",
+      "shadow": false
+    }
+  ],
   "shadow": [],
-  "all": []
+  "all": [
+    {
+      "code": "002448",
+      "name": "中原内配",
+      "industry": "汽车零部件",
+      "quality": 61,
+      "overnight": 65,
+      "passed": false,
+      "shadow": false,
+      "dataStatus": "invalid"
+    }
+  ]
 }
