@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026/12/28 23:00:23",
-  "signalTime": "2026-12-28T15:00:23.682Z",
+  "generatedAt": "2026/12/29 22:10:12",
+  "signalTime": "2026-12-29T14:10:12.832Z",
   "sampleTier": "late",
   "lateSnapshot": true,
   "dataValid": false,
-  "date": "2026-12-28",
-  "marketScore": 60,
+  "date": "2026-12-29",
+  "marketScore": 58,
   "marketState": "warn",
-  "marketLabel": "🟡 短线市场温度 60/100",
+  "marketLabel": "🟡 短线市场温度 58/100",
   "gate": {
     "tier": "warn",
     "allow": true,
@@ -17,54 +17,18 @@
   },
   "weekendHold": false,
   "funnel": {
-    "total": 5070,
-    "rejectST": 458,
-    "rejectLimit": 54,
-    "rejectPct": 4101,
-    "rejectVolRatio": 154,
-    "rejectTurnover": 200,
-    "rejectMktcap": 63,
-    "passed": 40
+    "total": 3700,
+    "rejectST": 277,
+    "rejectLimit": 83,
+    "rejectPct": 2529,
+    "rejectVolRatio": 466,
+    "rejectTurnover": 204,
+    "rejectMktcap": 100,
+    "passed": 41
   },
   "benchmark": [],
   "formal": [],
-  "candidates": [
-    {
-      "code": "002448",
-      "name": "中原内配",
-      "price": 10.56,
-      "pct": 6.24,
-      "industry": "汽车零部件",
-      "volMulti": 378.06,
-      "turnover": 7.19,
-      "delta": 0.6,
-      "dayHighTime": "11:14",
-      "tailNewHigh": false,
-      "closePos": 90,
-      "crowding": "低拥挤",
-      "fundTypes": [
-        "中性"
-      ],
-      "qualityScore": 61,
-      "overnightScore": 65,
-      "marketScore": 60,
-      "dataStatus": "invalid",
-      "passed": false,
-      "recommendation": "观望",
-      "shadow": false
-    }
-  ],
+  "candidates": [],
   "shadow": [],
-  "all": [
-    {
-      "code": "002448",
-      "name": "中原内配",
-      "industry": "汽车零部件",
-      "quality": 61,
-      "overnight": 65,
-      "passed": false,
-      "shadow": false,
-      "dataStatus": "invalid"
-    }
-  ]
+  "all": []
 }
