@@ -1,34 +1,253 @@
 {
-  "generatedAt": "2026/12/30 21:19:23",
-  "signalTime": "2026-12-30T13:19:23.268Z",
+  "generatedAt": "2026/12/31 21:38:49",
+  "signalTime": "2026-12-31T13:38:49.367Z",
   "sampleTier": "late",
   "lateSnapshot": true,
   "dataValid": false,
-  "date": "2026-12-30",
-  "marketScore": 0,
-  "marketState": "no",
-  "marketLabel": "🔴 短线市场温度 0/100",
+  "date": "2026-12-31",
+  "marketScore": 76,
+  "marketState": "ok",
+  "marketLabel": "🟢 短线市场温度 76/100",
   "gate": {
-    "tier": "no",
-    "allow": false,
-    "requireQ": null,
-    "requireO": null,
-    "label": "禁止隔夜交易（温度<50）"
+    "tier": "ok",
+    "allow": true,
+    "requireQ": 75,
+    "requireO": 75,
+    "label": "正常交易（温度≥70，Q≥75 且 O≥75）"
   },
   "weekendHold": false,
   "funnel": {
-    "total": 0,
-    "rejectST": 0,
-    "rejectLimit": 0,
-    "rejectPct": 0,
-    "rejectVolRatio": 0,
-    "rejectTurnover": 0,
-    "rejectMktcap": 0,
-    "passed": 0
+    "total": 4500,
+    "rejectST": 297,
+    "rejectLimit": 135,
+    "rejectPct": 2401,
+    "rejectVolRatio": 1040,
+    "rejectTurnover": 439,
+    "rejectMktcap": 111,
+    "passed": 77
   },
-  "benchmark": [],
+  "benchmark": [
+    {
+      "code": "301265",
+      "name": "华新科技",
+      "pct": 8.92,
+      "volRatio": 1.95,
+      "turnover": 4.39,
+      "industry": "环境治理"
+    },
+    {
+      "code": "688083",
+      "name": "中望软件",
+      "pct": 8.73,
+      "volRatio": 2.23,
+      "turnover": 3.7,
+      "industry": "软件开发"
+    },
+    {
+      "code": "000923",
+      "name": "河钢资源",
+      "pct": 8.72,
+      "volRatio": 4.6,
+      "turnover": 5.18,
+      "industry": "冶钢原料"
+    },
+    {
+      "code": "300846",
+      "name": "首都在线",
+      "pct": 8.54,
+      "volRatio": 2.16,
+      "turnover": 7.38,
+      "industry": "通信服务"
+    },
+    {
+      "code": "300687",
+      "name": "赛意信息",
+      "pct": 8.29,
+      "volRatio": 2.08,
+      "turnover": 7.79,
+      "industry": "IT服务Ⅱ"
+    },
+    {
+      "code": "300806",
+      "name": "斯迪克",
+      "pct": 8.27,
+      "volRatio": 1.49,
+      "turnover": 5.16,
+      "industry": "塑料"
+    },
+    {
+      "code": "002967",
+      "name": "广电计量",
+      "pct": 8.25,
+      "volRatio": 2.75,
+      "turnover": 3,
+      "industry": "专业服务"
+    },
+    {
+      "code": "300170",
+      "name": "汉得信息",
+      "pct": 8.21,
+      "volRatio": 1.74,
+      "turnover": 10.7,
+      "industry": "IT服务Ⅱ"
+    },
+    {
+      "code": "300520",
+      "name": "科大国创",
+      "pct": 8.13,
+      "volRatio": 1.6,
+      "turnover": 10.51,
+      "industry": "软件开发"
+    },
+    {
+      "code": "300348",
+      "name": "长亮科技",
+      "pct": 7.94,
+      "volRatio": 1.25,
+      "turnover": 8.5,
+      "industry": "软件开发"
+    }
+  ],
   "formal": [],
-  "candidates": [],
+  "candidates": [
+    {
+      "code": "688615",
+      "name": "合合信息",
+      "price": 99.27,
+      "pct": 5.52,
+      "industry": "软件开发",
+      "volMulti": 216.37,
+      "turnover": 5.94,
+      "delta": 0.23,
+      "dayHighTime": "10:17",
+      "tailNewHigh": false,
+      "closePos": 76,
+      "crowding": "低拥挤",
+      "fundTypes": [
+        "中性"
+      ],
+      "qualityScore": 68,
+      "overnightScore": 60,
+      "marketScore": 76,
+      "dataStatus": "invalid",
+      "passed": false,
+      "recommendation": "观望",
+      "shadow": false
+    },
+    {
+      "code": "603927",
+      "name": "中科软",
+      "price": 15.93,
+      "pct": 6.63,
+      "industry": "软件开发",
+      "volMulti": 355.27,
+      "turnover": 5.64,
+      "delta": -0.74,
+      "dayHighTime": "14:19",
+      "tailNewHigh": false,
+      "closePos": 84,
+      "crowding": "低拥挤",
+      "fundTypes": [
+        "中性"
+      ],
+      "qualityScore": 63,
+      "overnightScore": 58,
+      "marketScore": 76,
+      "dataStatus": "invalid",
+      "passed": false,
+      "recommendation": "观望",
+      "shadow": false
+    },
+    {
+      "code": "600271",
+      "name": "航天信息",
+      "price": 7.71,
+      "pct": 6.34,
+      "industry": "IT服务Ⅱ",
+      "volMulti": 230.07,
+      "turnover": 5.08,
+      "delta": -0.41,
+      "dayHighTime": "14:29",
+      "tailNewHigh": false,
+      "closePos": 94,
+      "crowding": "低拥挤",
+      "fundTypes": [
+        "中性"
+      ],
+      "qualityScore": 63,
+      "overnightScore": 58,
+      "marketScore": 76,
+      "dataStatus": "invalid",
+      "passed": false,
+      "recommendation": "观望",
+      "shadow": false
+    },
+    {
+      "code": "300348",
+      "name": "长亮科技",
+      "price": 10.87,
+      "pct": 7.94,
+      "industry": "软件开发",
+      "volMulti": 194.88,
+      "turnover": 8.5,
+      "delta": 0,
+      "dayHighTime": "10:49",
+      "tailNewHigh": false,
+      "closePos": 87,
+      "crowding": "中拥挤",
+      "fundTypes": [
+        "中性"
+      ],
+      "qualityScore": 62,
+      "overnightScore": 55,
+      "marketScore": 76,
+      "dataStatus": "invalid",
+      "passed": false,
+      "recommendation": "观望",
+      "shadow": false
+    }
+  ],
   "shadow": [],
-  "all": []
+  "all": [
+    {
+      "code": "688615",
+      "name": "合合信息",
+      "industry": "软件开发",
+      "quality": 68,
+      "overnight": 60,
+      "passed": false,
+      "shadow": false,
+      "dataStatus": "invalid"
+    },
+    {
+      "code": "603927",
+      "name": "中科软",
+      "industry": "软件开发",
+      "quality": 63,
+      "overnight": 58,
+      "passed": false,
+      "shadow": false,
+      "dataStatus": "invalid"
+    },
+    {
+      "code": "600271",
+      "name": "航天信息",
+      "industry": "IT服务Ⅱ",
+      "quality": 63,
+      "overnight": 58,
+      "passed": false,
+      "shadow": false,
+      "dataStatus": "invalid"
+    },
+    {
+      "code": "300348",
+      "name": "长亮科技",
+      "industry": "软件开发",
+      "quality": 62,
+      "overnight": 55,
+      "passed": false,
+      "shadow": false,
+      "dataStatus": "invalid"
+    }
+  ]
 }
