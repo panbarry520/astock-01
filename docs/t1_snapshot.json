@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026/12/31 21:38:49",
-  "signalTime": "2026-12-31T13:38:49.367Z",
+  "generatedAt": "2027/1/1 22:06:55",
+  "signalTime": "2027-01-01T14:06:55.858Z",
   "sampleTier": "late",
   "lateSnapshot": true,
   "dataValid": false,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "marketScore": 76,
   "marketState": "ok",
   "marketLabel": "🟢 短线市场温度 76/100",
@@ -15,16 +15,16 @@
     "requireO": 75,
     "label": "正常交易（温度≥70，Q≥75 且 O≥75）"
   },
-  "weekendHold": false,
+  "weekendHold": true,
   "funnel": {
-    "total": 4500,
-    "rejectST": 297,
+    "total": 3171,
+    "rejectST": 202,
     "rejectLimit": 135,
-    "rejectPct": 2401,
-    "rejectVolRatio": 1040,
-    "rejectTurnover": 439,
-    "rejectMktcap": 111,
-    "passed": 77
+    "rejectPct": 1529,
+    "rejectVolRatio": 775,
+    "rejectTurnover": 365,
+    "rejectMktcap": 101,
+    "passed": 64
   },
   "benchmark": [
     {
@@ -135,6 +135,54 @@
       "shadow": false
     },
     {
+      "code": "002777",
+      "name": "久远银海",
+      "price": 12.69,
+      "pct": 4.7,
+      "industry": "IT服务Ⅱ",
+      "volMulti": 290.16,
+      "turnover": 5.55,
+      "delta": -0.08,
+      "dayHighTime": "09:40",
+      "tailNewHigh": false,
+      "closePos": 74,
+      "crowding": "低拥挤",
+      "fundTypes": [
+        "中性"
+      ],
+      "qualityScore": 68,
+      "overnightScore": 60,
+      "marketScore": 76,
+      "dataStatus": "invalid",
+      "passed": false,
+      "recommendation": "观望",
+      "shadow": false
+    },
+    {
+      "code": "605366",
+      "name": "宏柏新材",
+      "price": 8.39,
+      "pct": 5.01,
+      "industry": "化学制品",
+      "volMulti": 199.76,
+      "turnover": 7.13,
+      "delta": 0.38,
+      "dayHighTime": "09:30",
+      "tailNewHigh": false,
+      "closePos": 86,
+      "crowding": "中拥挤",
+      "fundTypes": [
+        "中性"
+      ],
+      "qualityScore": 65,
+      "overnightScore": 65,
+      "marketScore": 76,
+      "dataStatus": "invalid",
+      "passed": false,
+      "recommendation": "观望",
+      "shadow": false
+    },
+    {
       "code": "603927",
       "name": "中科软",
       "price": 15.93,
@@ -215,6 +263,26 @@
       "industry": "软件开发",
       "quality": 68,
       "overnight": 60,
+      "passed": false,
+      "shadow": false,
+      "dataStatus": "invalid"
+    },
+    {
+      "code": "002777",
+      "name": "久远银海",
+      "industry": "IT服务Ⅱ",
+      "quality": 68,
+      "overnight": 60,
+      "passed": false,
+      "shadow": false,
+      "dataStatus": "invalid"
+    },
+    {
+      "code": "605366",
+      "name": "宏柏新材",
+      "industry": "化学制品",
+      "quality": 65,
+      "overnight": 65,
       "passed": false,
       "shadow": false,
       "dataStatus": "invalid"
